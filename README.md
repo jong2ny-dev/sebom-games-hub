@@ -3,7 +3,7 @@
 인디 게임 스튜디오 **SE_BOT 게임즈**의 두 게임을 소개하는 정적 사이트입니다.
 
 1. **《달빛그림자 : 되감는 밤》** — 한국 민속 달빛 공포 + 시간 되감기 뱀서류 · Android / Steam 데모 예정
-2. **《루프마트 02:00》** — 심야 편의점 루프 경영 타이쿤 · v12 테스트 빌드
+2. **《루프마트 02:00》** — 심야 편의점 루프 경영 타이쿤 · v13 테스트 빌드 (10개 지점 × 편의점 특산품 50종)
 
 - 🌐 라이브(예정): https://sebot-games-hub.vercel.app/
 - 🧵 소식·문의: https://www.threads.net/@sebot_games
@@ -14,7 +14,7 @@
 | --- | --- |
 | Hero | 두 게임의 실제 스크린샷(폰 목업)과 한 줄 소개 |
 | `#games` | 게임 01 《달빛그림자 : 되감는 밤》 · 게임 02 《루프마트 02:00》 — 특징, 실제 인게임 스크린샷 갤러리(라이트박스) |
-| `#devlog` | 2026.12.08 ~ 2026.12.17 개발 타임라인 + 다음 목표 |
+| `#devlog` | 2026.12.08 ~ 2026.12.18 개발 타임라인 + 다음 목표 |
 | `#about` | 스튜디오 소개 + Threads `@sebot_games` 연락 카드 |
 
 ## 실제 스크린샷 출처
@@ -27,10 +27,13 @@
 | `moonshade-menu.webp` | `달빛그림자 : 되감는 밤` Ver 2.6.2 메인 메뉴 |
 | `moonshade-gameplay.webp` | `달빛그림자 : 되감는 밤` Ver 2.6.2 1스테이지 플레이 |
 | `moonshade-clear.webp` | `달빛그림자 : 되감는 밤` Ver 2.6.1 2스테이지 클리어 · 스킬별 DPS |
-| `loopmart-gameplay.webp` | `루프마트 02:00` v12 골목점 플레이 |
-| `loopmart-branch.webp` | `루프마트 02:00` v12 시부야 지점 플레이 |
+| `loopmart-golmok-v13.webp` | `루프마트 02:00` v13 골목점 플레이 (주먹김밥·오징어핫바·드립 캔커피·얼큰 컵라면·분식 도시락) |
+| `loopmart-shibuya-v13.webp` | `루프마트 02:00` v13 3호점 시부야 플레이 (참치 오니기리·모찌 꼬치·말차라떼·소유라멘·초밥 모둠) |
+| `loopmart-manhattan-v13.webp` | `루프마트 02:00` v13 5호점 맨해튼 플레이 (뉴욕 베이글·스트리트 핫도그·블랙커피·컵누들·델리 샌드위치) |
+| `loopmart-gameplay.webp` | (v12 기록용, 페이지에서 미사용) `루프마트 02:00` v12 골목점 플레이 |
+| `loopmart-branch.webp` | (v12 기록용, 페이지에서 미사용) `루프마트 02:00` v12 시부야 지점 플레이 |
 
-원본 PNG는 `work/moonshade-v262/`, `work/moonshade-v261/`, `work/loopmart-v12/`에 있습니다.
+원본 PNG는 `work/moonshade-v262/`, `work/moonshade-v261/`, `work/loopmart-v13/`(`branch-kr0-골목.png`·`branch-jp0-시부야.png`·`branch-us0-맨해튼.png`), `work/loopmart-v12/`에 있습니다.
 
 ## 기술 스택
 

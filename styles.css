@@ -492,6 +492,66 @@ ul, ol { margin: 0; padding: 0; }
 .feat-grid p { font-size: .8rem; line-height: 1.6; color: var(--muted); word-break: keep-all; }
 .feat-grid p strong { color: var(--ink); }
 
+/* v13 update box */
+.update-box {
+  position: relative;
+  margin-top: 16px;
+  padding: 15px 15px 14px;
+  border-radius: 18px;
+  border: 1px solid var(--acc-line);
+  background: linear-gradient(135deg, rgba(176, 124, 255, .15), rgba(255, 126, 224, .07));
+}
+.ub-head { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 8px; }
+.ub-pill {
+  display: inline-flex; align-items: center;
+  font-size: .68rem; font-weight: 900; letter-spacing: .03em;
+  padding: 3px 9px; border-radius: 999px;
+  color: #1B0F33; background: var(--purple);
+  white-space: nowrap;
+}
+.update-box h4 { font-size: .98rem; font-weight: 900; letter-spacing: -.015em; color: #fff; word-break: keep-all; }
+.ub-lead { font-size: .83rem; line-height: 1.66; color: var(--ink-soft); word-break: keep-all; }
+.ub-lead strong, .ub-note strong { color: #fff; font-weight: 800; }
+.ub-branches {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  margin-top: 11px;
+}
+@media (min-width: 620px) { .ub-branches { grid-template-columns: 1fr 1fr; } }
+.ub-branches li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  column-gap: 6px;
+  align-items: start;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: rgba(10, 12, 26, .34);
+  border: 1px solid rgba(255, 255, 255, .09);
+  font-size: .78rem;
+  line-height: 1.5;
+}
+.ub-flag {
+  grid-row: 1 / span 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: .58rem;
+  font-weight: 900;
+  letter-spacing: .02em;
+  color: #E4CBFF;
+  background: rgba(176, 124, 255, .18);
+  border: 1px solid rgba(199, 155, 255, .38);
+}
+.ub-branches strong { display: block; font-size: .82rem; font-weight: 900; color: #fff; }
+.ub-branches li > span:last-child { grid-column: 2; color: #CBD2F0; word-break: keep-all; }
+.ub-note { margin-top: 11px; font-size: .78rem; line-height: 1.62; color: var(--muted); word-break: keep-all; }
+
 /* gallery strip */
 .gallery {
   display: flex;
