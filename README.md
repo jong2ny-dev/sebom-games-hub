@@ -1,11 +1,11 @@
-# SEBOM GAMES — 공식 소개 & 개발일지 페이지
+# SEBOT GAMES — 공식 소개 & 개발일지 페이지
 
-인디 게임 스튜디오 **SEBOM GAMES**의 두 게임을 소개하는 정적 사이트입니다.
+인디 게임 스튜디오 **SEBOT GAMES**의 두 게임을 소개하는 정적 사이트입니다.
 
 1. **《달빛그림자 : 되감는 밤》** — 한국 민속 달빛 공포 + 시간 되감기 뱀서류 · Android / Steam 데모 예정
 2. **《루프마트 02:00》** — 심야 편의점 루프 경영 타이쿤 · v12 테스트 빌드
 
-- 🌐 라이브(예정): https://sebom-games-hub.vercel.app/
+- 🌐 라이브(예정): https://sebot-games-hub.vercel.app/
 - 🧵 소식·문의: https://www.threads.com/@value_picker_
 
 ## 구성
