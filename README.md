@@ -6,7 +6,7 @@
 2. **《루프마트 02:00》** — 심야 편의점 루프 경영 타이쿤 · v13 테스트 빌드 (10개 지점 × 편의점 특산품 50종)
 
 - 🌐 라이브(예정): https://sebot-games-hub.vercel.app/
-- 🧵 소식·문의: https://www.threads.net/@sebot_games
+- 🧵 소식·문의: https://www.threads.com/@se_bot_games
 
 ## 구성
 
@@ -15,7 +15,7 @@
 | Hero | 두 게임의 실제 스크린샷(폰 목업)과 한 줄 소개 |
 | `#games` | 게임 01 《달빛그림자 : 되감는 밤》 · 게임 02 《루프마트 02:00》 — 특징, 실제 인게임 스크린샷 갤러리(라이트박스) |
 | `#devlog` | 2026.12.08 ~ 2026.12.18 개발 타임라인 + 다음 목표 |
-| `#about` | 만드는 사람(1인 개발자 + AI 팀원) 소개 + Threads `@sebot_games` 연락 카드 |
+| `#about` | 만드는 사람(1인 개발자 + AI 팀원) 소개 + Threads `@se_bot_games` 연락 카드 |
 
 ## 실제 스크린샷 출처
 
