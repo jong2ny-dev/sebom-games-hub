@@ -6,7 +6,9 @@
 2. **《루프마트 02:00》** — 심야 편의점 루프 경영 타이쿤 · v16 테스트 빌드 (약 1,047만 가지 조합형 손님 · 도깨비 v2 · 해외 8지점 현지화)
 
 - 🌐 라이브: https://sebot-games-hub.vercel.app/
-- 🧵 소식·문의: https://www.threads.com/@se_bot_games
+- 🧵 Threads 소식·문의: https://www.threads.com/@se_bot_games
+- 📗 네이버 블로그: https://blog.naver.com/alldayzz
+- 📘 티스토리: https://blog4550.tistory.com
 
 ## 구성
 
@@ -16,7 +18,7 @@
 | `#games` | 게임 01 《달빛그림자 : 되감는 밤》 · 게임 02 《루프마트 02:00》 — 특징, 실제 인게임 스크린샷 갤러리(라이트박스) |
 | `#devlog` | **개발일지(현재 공개 1호·2호)** — 2026-12-20 사용자 지시로 이미 발행된 1호(첫 인사)·2호(달빛그림자 시작)만 노출. 3호~28호는 블로그 원본 DB에 보관 중이며 추후 다시 공개 예정. 카테고리 필터·정렬·상세 모달(라이트박스·이전/다음 글·딥링크 `#devlog-b2`) 유지 |
 | `#devlog #roadmap` | **NEXT · 출시 로드맵** — 출시까지 6단계(P1~P6)와 현재 위치 P1, 두 게임의 최신 상태(Ver 2.6.8 · v16)와 다음 목표 |
-| `#about` | 만드는 사람(1인 개발자 + AI 팀원) 소개 + Threads `@se_bot_games` 연락 카드 |
+| `#about` | 만드는 사람(1인 개발자 + AI 팀원) 소개 + 3채널(Threads `@se_bot_games`, 네이버 블로그 `alldayzz`, 티스토리 `blog4550`) 연락 카드 |
 
 ## 개발일지 데이터 (현재 공개 1~2호)
 

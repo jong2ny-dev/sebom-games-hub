@@ -326,6 +326,52 @@ ul, ol { margin: 0; padding: 0; }
 .hero-facts dt { font-size: .7rem; font-weight: 700; color: var(--muted); letter-spacing: .02em; }
 .hero-facts dd { font-size: 1.05rem; font-weight: 900; color: #fff; letter-spacing: -.01em; white-space: nowrap; }
 
+/* hero channel bar — Threads · 네이버 블로그 · 티스토리 */
+.hero-channels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+}
+.hero-channel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 9px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .05);
+  text-decoration: none;
+  transition: transform .08s ease, border-color .15s ease, background .15s ease;
+}
+.hero-channel:hover { transform: translateY(-1px); border-color: var(--line-strong); background: rgba(255, 255, 255, .1); }
+.hero-channel-mark {
+  flex: 0 0 auto;
+  width: 28px; height: 28px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: #101427;
+  font-weight: 900;
+  font-size: .9rem;
+}
+.hero-channel--naver .hero-channel-mark { color: #03A94D; }
+.hero-channel--tistory .hero-channel-mark { color: #E8501E; }
+.hero-channel-body { min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.hero-channel-body small { font-family: var(--mono); font-size: .58rem; font-weight: 800; letter-spacing: .04em; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero-channel-body strong { font-size: .74rem; font-weight: 900; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero-channel-go { margin-left: auto; font-size: .82rem; font-weight: 800; color: var(--gold); flex: 0 0 auto; }
+@media (max-width: 420px) {
+  .hero-channels { gap: 6px; }
+  .hero-channel { padding: 8px 8px; gap: 6px; border-radius: 12px; }
+  .hero-channel-mark { width: 24px; height: 24px; border-radius: 8px; font-size: .8rem; }
+  .hero-channel-body small { font-size: .52rem; }
+  .hero-channel-body strong { font-size: .66rem; }
+  .hero-channel-go { display: none; }
+}
+
 /* hero visual: two phones */
 .hero-visual {
   display: flex;
@@ -753,6 +799,20 @@ ul, ol { margin: 0; padding: 0; }
 .thread-info strong { display: block; font-size: 1.08rem; font-weight: 900; color: #fff; letter-spacing: -.01em; }
 .thread-info span { display: block; font-size: .78rem; color: #C6CEEE; margin-top: 2px; }
 .thread-go { margin-left: auto; font-size: 1.4rem; font-weight: 800; color: #fff; flex: 0 0 auto; }
+
+/* 3-channel cards (Threads · 네이버 블로그 · 티스토리) */
+.channel-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.channel-card { padding: 16px; }
+.channel-card--naver { background: linear-gradient(135deg, rgba(3, 199, 90, .2), rgba(94, 230, 196, .1)); }
+.channel-card--naver .thread-mark { color: #03A94D; }
+.channel-card--naver .thread-info small { color: #A9F0CF; }
+.channel-card--tistory { background: linear-gradient(135deg, rgba(255, 108, 45, .2), rgba(255, 209, 92, .1)); }
+.channel-card--tistory .thread-mark { color: #E8501E; }
+.channel-card--tistory .thread-info small { color: #FFD0B8; }
+@media (max-width: 420px) {
+  .channel-card { padding: 14px; gap: 12px; }
+  .channel-card .thread-info strong { font-size: .98rem; }
+}
 
 /* ---------- Footer ---------- */
 .site-footer {
