@@ -363,12 +363,18 @@ ul, ol { margin: 0; padding: 0; }
 .hero-channel-body small { font-family: var(--mono); font-size: .58rem; font-weight: 800; letter-spacing: .04em; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hero-channel-body strong { font-size: .74rem; font-weight: 900; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hero-channel-go { margin-left: auto; font-size: .82rem; font-weight: 800; color: var(--gold); flex: 0 0 auto; }
-@media (max-width: 420px) {
-  .hero-channels { gap: 6px; }
-  .hero-channel { padding: 8px 8px; gap: 6px; border-radius: 12px; }
+@media (max-width: 600px) {
+  .hero-channels { grid-template-columns: 1fr; gap: 6px; margin-top: 18px; }
+  .hero-channel { padding: 9px 12px; gap: 10px; border-radius: 14px; }
+  .hero-channel-mark { width: 26px; height: 26px; border-radius: 8px; font-size: .84rem; }
+  .hero-channel-body { flex-direction: row; align-items: baseline; gap: 8px; }
+  .hero-channel-body small { font-size: .6rem; }
+  .hero-channel-body strong { font-size: .82rem; }
+  .hero-channel-go { display: block; font-size: .95rem; }
+}
+@media (min-width: 960px) and (max-width: 1060px) {
+  .hero-channel { padding: 9px 8px; gap: 6px; }
   .hero-channel-mark { width: 24px; height: 24px; border-radius: 8px; font-size: .8rem; }
-  .hero-channel-body small { font-size: .52rem; }
-  .hero-channel-body strong { font-size: .66rem; }
   .hero-channel-go { display: none; }
 }
 
