@@ -1,7 +1,7 @@
 /* ============================================================
    SE_BOT GAMES — app.js
    헤더 스크롤 상태 · 스크롤 등장 · 스크린샷 라이트박스
-   · 개발일지(1~28호) 필터/정렬/상세 모달
+   · 개발일지 필터/정렬/상세 모달
    ============================================================ */
 (function () {
   'use strict';
@@ -130,7 +130,7 @@
     };
   }
 
-  /* ---------- 개발일지 (1~28호) ---------- */
+  /* ---------- 개발일지 ---------- */
   var DL = window.SEBOT_DEVLOG;
   var dlGrid = document.getElementById('dlGrid');
   var dlModal = document.getElementById('dlModal');
@@ -221,7 +221,7 @@
       if (statusEl) {
         var label = '';
         (DL.filters || []).forEach(function (f) { if (f.id === state.filter) label = f.label; });
-        statusEl.textContent = label + ' 개발일지 ' + list.length + '편' + (state.filter === 'all' ? ' (1호~28호)' : '');
+        statusEl.textContent = label + ' 개발일지 ' + list.length + '편' + (state.filter === 'all' && posts.length ? ' (1호~' + posts[posts.length - 1].num + '호)' : '');
       }
     }
 

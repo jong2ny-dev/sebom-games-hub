@@ -14,11 +14,11 @@
 | --- | --- |
 | Hero | 두 게임의 실제 스크린샷(폰 목업)과 한 줄 소개 |
 | `#games` | 게임 01 《달빛그림자 : 되감는 밤》 · 게임 02 《루프마트 02:00》 — 특징, 실제 인게임 스크린샷 갤러리(라이트박스) |
-| `#devlog` | **개발일지 1~28호 전체** — 카테고리 필터(전체 · 달빛그림자 · 루프마트 02:00 · 공지/신작), 최신순/1호부터 정렬, 카드 클릭 시 전체 본문 + 실제 스크린샷 모달(라이트박스·이전/다음 글·딥링크 `#devlog-b12`) |
+| `#devlog` | **개발일지(현재 공개 1호·2호)** — 2026-12-20 사용자 지시로 이미 발행된 1호(첫 인사)·2호(달빛그림자 시작)만 노출. 3호~28호는 블로그 원본 DB에 보관 중이며 추후 다시 공개 예정. 카테고리 필터·정렬·상세 모달(라이트박스·이전/다음 글·딥링크 `#devlog-b2`) 유지 |
 | `#devlog #roadmap` | **NEXT · 출시 로드맵** — 출시까지 6단계(P1~P6)와 현재 위치 P1, 두 게임의 최신 상태(Ver 2.6.8 · v16)와 다음 목표 |
 | `#about` | 만드는 사람(1인 개발자 + AI 팀원) 소개 + Threads `@se_bot_games` 연락 카드 |
 
-## 개발일지(1~28호) 데이터
+## 개발일지 데이터 (현재 공개 1~2호)
 
 개발일지 본문과 스크린샷은 블로그 앱 원본(`work/sebot-blog-app/index.html`의 `DB.posts`)에서 자동 생성합니다.
 
@@ -26,8 +26,8 @@
 python3 work/vercel-games-hub-devlog-build/build_devlog.py
 ```
 
-- `devlog-data.js` — `window.SEBOT_DEVLOG` (28편 본문 HTML + 메타데이터, `devlog-data.js`는 생성 파일이라 직접 수정하지 않음)
-- `assets/devlog/` — 각 호에 실린 실제 스크린샷 54장 + 인트로 영상 1편 (원본 블로그 DB에서 추출)
+- `devlog-data.js` — `window.SEBOT_DEVLOG` (공개 2편 본문 HTML + 메타데이터, `devlog-data.js`는 생성 파일이라 직접 수정하지 않음)
+- `assets/devlog/` — 공개된 1~2호에 실린 실제 스크린샷 (원본 블로그 DB에서 추출)
 - 원고의 `[사진 N · 파일명] / ▲ 캡션 / 대체텍스트: …` 복사용 마커는 웹사이트에 노출하지 않고, 실제 이미지(`<figure>`)와 캡션으로 렌더링합니다. `대체텍스트`는 `img alt`로 들어갑니다.
 
 ## 실제 스크린샷 출처
@@ -46,7 +46,7 @@ python3 work/vercel-games-hub-devlog-build/build_devlog.py
 | `devlog/52-loopmart-v16-kr.webp` | `루프마트 02:00` v16 골목점 — 조합형 손님 5명 |
 | `devlog/53-loopmart-v16-dokkaebi.webp` | `루프마트 02:00` v16 골목점 — 도깨비 v2 |
 | `devlog/54-loopmart-v16-global.webp` | `루프마트 02:00` v16 맨해튼점 — 해외 현지화 + 도깨비 v2 |
-| `devlog/*` (그 외) | 개발일지 1~28호에 실린 실제 빌드 스크린샷·인트로 영상 |
+| `devlog/*` (그 외) | 공개된 개발일지(1~2호)에 실린 실제 빌드 스크린샷 |
 | `loopmart-gameplay.webp` | (v12 기록용, 페이지에서 미사용) `루프마트 02:00` v12 골목점 플레이 |
 | `loopmart-branch.webp` | (v12 기록용, 페이지에서 미사용) `루프마트 02:00` v12 시부야 지점 플레이 |
 
