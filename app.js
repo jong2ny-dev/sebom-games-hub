@@ -149,6 +149,7 @@
     var modalShort = document.getElementById('dlModalShort');
     var modalMeta = document.getElementById('dlModalMeta');
     var modalTags = document.getElementById('dlModalTags');
+    var modalLinks = document.getElementById('dlModalLinks');
     var modalClose = document.getElementById('dlModalClose');
     var dlPrev = document.getElementById('dlPrev');
     var dlNext = document.getElementById('dlNext');
@@ -255,6 +256,14 @@
       modalTitle.textContent = p.title;
       modalShort.textContent = p.short || '';
       modalTags.innerHTML = (p.tags || []).map(function (t) { return '<span class="dl-hash">#' + escHtml(t) + '</span>'; }).join('');
+      if (modalLinks) {
+        var links = p.links || [];
+        modalLinks.innerHTML = links.map(function (l) {
+          return '<a class="dl-source dl-source--' + escHtml(l.type || 'link') + '" href="' + escHtml(l.url) + '" target="_blank" rel="noopener noreferrer">' +
+            escHtml(l.label || l.url) + ' <span aria-hidden="true">↗</span></a>';
+        }).join('');
+        modalLinks.hidden = !links.length;
+      }
       modalBody.innerHTML = p.html;
       modalBody.scrollTop = 0;
       updateNav();

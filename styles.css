@@ -1173,6 +1173,28 @@ ul, ol { margin: 0; padding: 0; }
 .dl-modal-short { margin-top: 6px; font-size: .86rem; color: var(--ink-soft); word-break: keep-all; }
 .dl-modal-tags { display: flex; flex-wrap: wrap; gap: 5px 9px; margin-top: 9px; }
 .dl-hash { font-size: .72rem; font-weight: 700; color: #8FB4E8; }
+.dl-modal-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.dl-modal-links[hidden] { display: none; }
+.dl-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, .06);
+  color: #DCE2F8;
+  font-size: .74rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background .15s ease, border-color .15s ease;
+}
+.dl-source:hover { background: rgba(255, 255, 255, .14); }
+.dl-source--naver { border-color: rgba(3, 199, 90, .55); color: #8FF0B5; }
+.dl-source--naver:hover { background: rgba(3, 199, 90, .18); }
+.dl-source--tistory { border-color: rgba(255, 138, 76, .55); color: #FFC09A; }
+.dl-source--tistory:hover { background: rgba(255, 138, 76, .18); }
 .dl-modal-body {
   flex: 1 1 auto;
   min-height: 0;
@@ -1297,6 +1319,7 @@ ul, ol { margin: 0; padding: 0; }
     border-top: 0;
   }
   .dl-modal-head { padding: max(16px, env(safe-area-inset-top)) 16px 12px; }
+  .dl-source { font-size: .76rem; padding: 6px 12px; }
   .dl-modal-body { padding: 14px 16px 26px; font-size: .92rem; }
   .dl-h { font-size: 1.06rem; }
   .dl-sub { font-size: .95rem; }
