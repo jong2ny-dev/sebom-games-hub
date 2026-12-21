@@ -1195,6 +1195,8 @@ ul, ol { margin: 0; padding: 0; }
 .dl-source--naver:hover { background: rgba(3, 199, 90, .18); }
 .dl-source--tistory { border-color: rgba(255, 138, 76, .55); color: #FFC09A; }
 .dl-source--tistory:hover { background: rgba(255, 138, 76, .18); }
+.dl-source--threads { border-color: rgba(255, 209, 92, .55); color: #FFE7B0; }
+.dl-source--threads:hover { background: rgba(255, 209, 92, .18); }
 .dl-modal-body {
   flex: 1 1 auto;
   min-height: 0;
